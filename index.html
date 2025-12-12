@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ERP Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+  <header>
+    <h1>ERP Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <div class="sidebar">
+    <a href="#" onclick="showSection('home')">🏠 Home</a>
+    <a href="#" onclick="showSection('employees')">👥 Employees</a>
+    <a href="#" onclick="showSection('reports')">📊 Reports</a>
+  </div>
+
+  <main id="content">
+    <section id="home" class="active">
+      <h2>Welcome to ERP System</h2>
+      <p>This is your central dashboard.</p>
+    </section>
+
+    <section id="employees">
+      <h2>Employees</h2>
+      <table>
+        <tr><th>ID</th><th>Name</th><th>Department</th></tr>
+        <tr><td>101</td><td>SARATH</td><td>Sales</td></tr>
+        <tr><td>101</td><td>summu</td><td>HR</td></tr>
+        <tr><td>101</td><td>YASWANTH</td><td>Sales</td></tr>
+       
+    <section id="reports">
+      <h2>Reports</h2>
+      <p>Monthly report data will be shown here.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
